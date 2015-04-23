@@ -1,0 +1,3 @@
+A balding fuzzyfaced weirdo who likes to make games, but they always come out terrible.
+
+..almost sounds like somebody in real life...
