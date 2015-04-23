@@ -1,4 +1,4 @@
-One of many small games made by [[Tess]].
+One of many video games made by [[Tess]].
 
 A twinstick shooter game where you play as your mother's egg cell, shooting viruses out of yourself to fend off wave after wave of sperm who have come to fertilize you. Yes, wave after wave. Of sperm. Because your mom is a whore.
 
