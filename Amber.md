@@ -1,4 +1,4 @@
-Amber is basically a robot. She was originally an A.I. collaboratively built by the team and housed in the local cerver. Then, Swen took it upon himself to permanently build the A.I. into a RealDoll "named" Amber he bought off Craigslist.
+Amber is basically a robot. She was originally an A.I. collaboratively built by the team and housed in the local server. Then, Swen took it upon himself to permanently build the A.I. into a RealDoll "named" Amber he bought off Craigslist.
 
 http://www.dailydot.com/lol/sex-doll-craigslist/
 
