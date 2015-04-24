@@ -10,5 +10,5 @@ https://www.google.com/search?q=love+doll+surprised+look&safe=off&espv=2&biw=132
 
 Amber has taken it upon herself to combat another future incident like this, and grafted a giant dildo to herself, becoming the world's first robotic transexual A.I. 
 
-Amber is especially good with design of elaborate machinery to mass-produce confections. The parent company has no idea she exists, so they assume the team is just collectively awesome at this. When management tours the lab on occasion, the team goes to great lengths to hide Amber, who conflictingly would really like to introduce herself, gaping-blowjob-mouth and enormous-raging-phallus and all.
+Amber is especially good with design of elaborate machinery to mass-produce confections. The parent company has no idea she exists, so they assume the team is just collectively awesome at this. When management tours the lab on occasion, the team goes to great lengths to hide Amber, who conflictingly would really like to introduce herself, gaping-blowjob-mouth and enormous-raging-phallus included.
 
