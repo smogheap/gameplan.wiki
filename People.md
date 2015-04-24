@@ -1,8 +1,9 @@
 The people of Gameplan...
 
-[[Amber]]
-[[Cyndie]]
-[[Steve]]
-[[Swen]]
-[[Tess]]
-[[Weenis]]
+* [[Amber]]
+* [[Cyndie]]
+* [[Michael]]
+* [[Steve]]
+* [[Swen]]
+* [[Tess]]
+* [[Weenis]]
