@@ -5,9 +5,9 @@ Tess is one of the female leads who is smart and very together. Contrary to most
 ### Creations
 Tess enjoys creating games for her own amusement, which often seem a bit/incredibly "off" in one way or another.  That's the polite way of saying most of them are brilliantly inappropriate. 
 * [[Plower Defense]]
-* Ethnic Cleanser
-* Master of Eugenics
-* Smashy Lunch
+* [[Ethnic Cleanser]]
+* [[Master of Eugenics]]
+* [[Smashy Lunch]]
 
 She has secretly invented eye contacts that add the ability for her to see in the ultraviolet spectrum. She did this to avoid all the bodily fluids and ejaculate that the nerds she works with have undoubtedly spilled about the lab and onto themselves. People think she's got some sort of nervous condition because she will occasionally react with startled alarm at the sight of what seems like nothing in particular. You can bet though that she's avoiding a big jizzy mess that only she can see.
 
