@@ -1,6 +1,6 @@
 Mark Weenis is devoutly religious, although the faith he subscribes to is uncertain. Maybe he just coasts by on talk of a higher power to feel better about himself, but who knows? Nobody. Because nobody gives a shit.
 
-He's closed-minded ex-military judgmental ninny who's gluten free, allergic to every food you could ever possibly be interested in actually eating, and...wants to have lunch with you. Why? So he can whine about gluten, peanuts, high-fructose corn syrup, GMOs, preservatives, and your lack of acceptance of a higher power, especially his. 
+He's a closed-minded ex-military judgmental ninny who's gluten free, allergic to every food you could ever possibly be interested in actually eating, and...wants to have lunch with you. Why? So he can whine about gluten, peanuts, high-fructose corn syrup, GMOs, preservatives, and your lack of acceptance of a higher power, especially his. 
 
 He relies on his large muscular build to constantly intrude on conversations bemoaning his intolerances and allergies as though they're a death sentence if so much as a peanut exists in the same room with him. In reality though, gluten might just make him kind of gassy. And also, it might make his poop a bit softer than he'd like.
 
