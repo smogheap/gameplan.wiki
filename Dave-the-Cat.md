@@ -1,3 +1,3 @@
 Dave is the lab's cat.  He's been there longer than anyone else. He used to not talk, but now he does. Nobody knows why. Dave's a big fan of cat memes. Cat meme jokes will factor in heavily to Dave's dialog. Specifically, ripping off cat meme humor. Dave and [[Amber]] are friends.
 
-Dave gets along with [[Swen]] too, but gets angry when he talks about the early days of [[Gameplan]] as though he had any idea.
+Dave gets along with [[Swen]] too, but gets angry when he talks about the early days of [[Gameplan]] as though he has any idea.
