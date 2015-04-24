@@ -4,7 +4,7 @@ He's a closed-minded ex-military judgmental ninny who's gluten free, allergic to
 
 He relies on his large muscular build to constantly intrude on conversations bemoaning his intolerances and allergies as though they're a death sentence if so much as a peanut exists in the same room with him. In reality though, gluten might just make him kind of gassy. And also, it might make his poop a bit softer than he'd like.
 
-People want to punch him in the face on sight. Sometimes they do. When he tries to physically retaliate, they just flick a peanut at him. He runs away squealing, only to return later displaying a barely-visible red spot that he'll claim is the life-threatening result of your abuse. He doesn't have sex, supposedly because one time he put on a condom and his heart stopped.
+People want to punch him in the face on sight, but he's big and would physically retaliate, so they just flick peanuts at him. He runs away squealing, only to return later displaying a barely-visible red spot that he'll claim is the life-threatening result of your abuse. He doesn't have sex, supposedly because one time he put on a condom and his heart stopped.
 
 He's in charge of designing organic, healthy snack additives and products. Because of the enormous markup on these designer products, he's loaded. And his fortune hasn't come from ripping people off...it's a gift from the lord.
 
