@@ -1,0 +1,1 @@
+A god-game where you overlook a bustling city, using finger taps to squish any of the people you deem undesirable.
