@@ -1,0 +1,1 @@
+A Cooking Mama-styled game where you pick a housekeeper from a variety of different foreign countries and work as hard as you can to keep your job but must not die of exhaustion.
