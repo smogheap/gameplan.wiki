@@ -1,0 +1,1 @@
+A tablet/phone game where you flick your lunch off the table and splatter it across the wall in front of you.  Points are awarded based on a calories X splatter circumference calculation.  There are voiceovers as you send food flying such as, "This sucks!  I hate this!  I'll never turn this into poo!"
