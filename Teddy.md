@@ -2,4 +2,3 @@ Ted likes Harley Davidson motorcycles, football and video games, and embodies ev
 
 His peers mostly keep him around just to wind him up and watch him explode. Ted still doesn't realize that his app is vulnerable to someone intentionally adding wrong information to Wikipedia. The team easily makes him the patsy for their machinations by misleading him that way. He believes he and [[Tess]] share a special bond because he's a huge obsessive fan of her games. They totally don't.
 
-Secretly, he wears a butt-plug at all times. He's absolutely dying to share this with others for unknown reasons, presumably to own the shame he hides. If you get him drunk enough, he will try to confess this secret to you, but thus far has always passed out before the revelation was fully revealed.
