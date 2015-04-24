@@ -6,6 +6,6 @@ The people of Gameplan...
 * [[Michael]]
 * [[Steve]]
 * [[Swen]]
-* [[Teddie]]
+* [[Teddy]]
 * [[Tess]]
 * [[Weenis]]
