@@ -5,3 +5,5 @@ And thus, is born the character stereotype of "The Steve".
 Steve is an expert at creating shapes out of frosting. He's extremely excited at the potential of 3D printing in the confections industry, but dreads that "amateurs" will dilute the public's appreciation of his own personal pioneering brilliance in the field. 
 
 Secretly, he wears a butt-plug at all times. He's absolutely dying to share this with others for unknown reasons, presumably to own the shame he hides. If you get him drunk enough, he will try to confess this secret to you, but thus far has always passed out before the revelation was fully revealed.
+
+His puzzles and games will be of the building/stacking variety.
