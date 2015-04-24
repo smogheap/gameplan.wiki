@@ -1,8 +1,6 @@
-Welcome to the gameplan wiki!
+Welcome to the Gameplan wiki!
 
-This is "HOME". 
-
-That's either super awesome and comforting, or it's ultra-mega boring and most likely the place where you'll blow your head off to end it all.
+[[Cupcake Industries]] is a business which specializes in pastries, confections, political lobbying, third-world paramilitary operations, that kind of thing.  Within its ranks of employees, and without management's knowledge, an underground organization called [[Gameplan]] has emerged.
 
 * Meet the [[people]] of Gameplan!
 * Explore the [[places]]!
