@@ -4,4 +4,4 @@ A twinstick shooter game where you play as your mother's egg cell, shooting viru
 
 ![screenshot](https://raw.githubusercontent.com/smogheap/gameplan/master/work/spermwar.png)
 
-The powerups will let you switch between different viruses to launch. (herpes through HIV) These are all plentiful and your egg is loaded with them, courtesy of all your disgusting potential fathers. For once, there's a shooter game where the enemies dropping power-ups finally makes a lot of goddamn sense.
+The powerups will let you switch between different viruses to launch. (herpes through HIV) These are all plentiful and your egg is loaded with them, courtesy of all your disgusting potential fathers. For once, there's a shooter game where the enemies dropping power-ups for you to kill them with finally makes a lot of goddamn sense.
