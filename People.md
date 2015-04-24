@@ -9,3 +9,8 @@ The people of Gameplan...
 * [[Teddy]]
 * [[Tess]]
 * [[Weenis]]
+
+See also the non-human people:
+
+* [[Dave the cat]]
+* [[Kitty the dog]]
