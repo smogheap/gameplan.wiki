@@ -1,1 +1,1 @@
-This guy's a jerk. But you just can't help but like him.
+This guy's a jerk. But you just can't help but kinda like him for it.
