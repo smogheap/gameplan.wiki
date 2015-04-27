@@ -2,11 +2,11 @@
 
 
 
-Enemy Headquarters
+[[Enemy Headquarters]]
 
-The President's sock drawer
+[[The President's sock drawer]]
 
-The Beach
+[[The Beach]]
 
 [[The Science Museum]]
 
