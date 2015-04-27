@@ -17,7 +17,14 @@ Using phones having this ability. We'd set things up so that minigames are playe
 
 _Specialist: Dave_
 
-Variations on a planned mini-game where you have to pop certain objects through a surface and onto a moving area below. Objects can either be cleared as a goal, or things need to be dropped in certain locations below to clear, or maybe need to drag and drop other colors from an inventory to complete a pattern? It's a concept that's meant to be ultra flexible and offer multiple play-styles through a common format.
+Variations on a planned mini-game where you have to pop certain objects through a surface and onto a moving area below. Objects can either be cleared as a goal, or things need to be dropped in certain locations below to clear, or maybe need to drag and drop other colors from an inventory to complete a pattern? It's a concept that's meant to be ultra flexible and offer multiple play-styles through a common format. Bubble wrap? Squishing peas? Electrified circuits?
+
+
+**Circuit Builder**
+
+_Specialist: Swen_
+
+A puzzle game where you're tasked with building real-world circuitry. It'd use the standard wiring diagrams as icons, etc. Things will go horribly wrong when you make a mistake. It'd be fun. Learning fun. Yes, you will learn. No, you won't hardly realize it. Yes, it will be ridiculous too.
 
 
 
