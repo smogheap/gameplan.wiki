@@ -24,7 +24,7 @@ Variations on a planned mini-game where you have to pop certain objects through 
 
 _Specialist: Swen_
 
-A puzzle game where you're tasked with building real-world circuitry. It'd use the standard wiring diagrams as icons, etc. Things will go horribly wrong when you make a mistake. It'd be fun. Learning fun. Yes, you will learn. No, you won't hardly realize it. Yes, it will be ridiculous too.
+A puzzle game where you're tasked with building real-world circuitry. It'd use the standard wiring diagrams as icons, etc. Things will go horribly wrong when you make a mistake. It'd be fun. Learning fun. Yes, you will learn. No, you won't hardly realize it. Yes, it will be ridiculous too. A lot of the games/devices will come from this series to unlock them. 
 
 
 
