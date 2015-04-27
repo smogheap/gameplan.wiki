@@ -1,4 +1,4 @@
-### Augmented Reality
+**Augmented Reality**
 Specialist: Tess
 Using phones having this ability. We'd set things up so that minigames are played like that. 
 
