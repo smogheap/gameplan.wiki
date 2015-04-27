@@ -1,0 +1,5 @@
+The lab is huge. On the books, it's just supposed to be a place to refine sugary treats and designer frosting for said treats. It's way, way larger than could ever be necessary for that. What's called the lab is also a storage center for many many past and future projects. Some long forgotten, some perhaps very much in play. There are many parts of it that even long-serving team members haven't explored. Even more commonly, they've been in an area, seen something interesting, and lost the damn keys. Or maybe the keys were taken by persons unknown? 
+
+Naturally, there may be another way in to these mysterious areas. But why wouldn't important tech be sealed in a room with only one way in, and locked securely?? Who stores something amazing in a room, then locks it, but builds in another way to get in through some convoluted method? 
+
+Geeks, that's who. Geeks who are unscrupulous and work for a company that wants to keep its secrets. 
