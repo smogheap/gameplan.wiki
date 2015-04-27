@@ -1,0 +1,1 @@
+There's a major beach nearby where the team launches some of their creations. Partly I want a beach locale because there aren't enough (public) beach levels in videogames, and also because freaking out families in bathing suits is funny. And, beaches open up play possibilities.
