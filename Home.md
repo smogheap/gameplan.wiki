@@ -5,3 +5,5 @@ Welcome to the Gameplan wiki!
 * Meet the [[people]] of Gameplan!
 * Explore the [[places]]!
 * Gape in awe at the [[gadgets]]!
+* Thrill to the [[minigame arcade]]!
+* Lust after the [[goodies]]!
