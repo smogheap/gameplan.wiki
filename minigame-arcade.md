@@ -1,2 +1,2 @@
-[Ethnic Cleanser]
+[[Ethnic Cleanser]]
 
