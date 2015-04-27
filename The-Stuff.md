@@ -1,0 +1,5 @@
+You can win stuff. You can find stuff. We'll sell you stuff! Yes, we'll even give you stuff!
+
+I think the stuff should be 2D pixel art, but the game pops them out into 3D to rotate. It should be fun, and not a letdown with just a tiny sprite. In the descriptions for items, it can say what's needed, but maybe save replays to relive how you won that awesome thing? At least a link to the event to replay. Keeps track of a "shown to" list. That can factor into future events, etc.
+
+When a player starts the game, you're living in your car. Then a co-worker brings you to see a new invention, and it's built out of your friggin' car. Now you're sleeping on a couch in the lab. You gotta earn a house. We could make this initial house purchase a big deal, because we want players to own that space. They'll expand it, use it as a hub for activities, and fill it full of stuff.
