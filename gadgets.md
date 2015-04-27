@@ -1,6 +1,7 @@
 **Augmented Reality**
 
-Specialist: Tess
+Specialist: **Tess**
+
 Using phones having this ability. We'd set things up so that minigames are played like that. 
 
 * GPS would be utilized to make people do it away from their home at times. 
