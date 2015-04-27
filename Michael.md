@@ -1,4 +1,4 @@
-(their boss who is gay, but that isn't really an issue_
+(their boss who is gay, but that isn't really an issue)
 
 Michael is a really great corporate executive. He manages the team from his off-site office at the corporate headquarters. He's a gay straight-man. Like, literally, he's the straight-man for some of our humor. Even though he's not straight. Get it? Do you? A gay straight-man? Huh?
 
