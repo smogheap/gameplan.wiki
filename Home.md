@@ -6,5 +6,5 @@ Welcome to the Gameplan wiki!
 * Explore the [[places]]!
 * Gape in awe at the [[gadgets]]!
 * Thrill to the [[minigame arcade]]!
-* Lust after the [[goodies]]!
+* Lust after [[The Stuff]]!
 * Blow your mind over the insane [[battle mechanics]]!
