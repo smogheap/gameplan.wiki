@@ -9,6 +9,7 @@ The people of Gameplan...
 * [[Some other unnamed person]]
 * [[Tess]]
 * [[Weenis]]
+* [[YOU!!!!]]
 
 See also the non-human people:
 
