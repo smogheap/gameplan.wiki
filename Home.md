@@ -8,3 +8,5 @@ Welcome to the Gameplan wiki!
 * Thrill to the [[minigame arcade]]!
 * Lust after [[The Stuff]]!
 * Blow your mind over the insane [[battle mechanics]]!
+
+Oh, and there are ramblings as well.
