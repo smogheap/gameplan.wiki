@@ -1,0 +1,1 @@
+The team has a habit of regularly breaking into exhibits at the local science museum to trick people into testing out their crazy inventions. Museum staff has no idea there's a mole. MOLE! MOLEY MOLEY MOLE!
