@@ -12,11 +12,18 @@ Using phones having this ability. We'd set things up so that minigames are playe
 
 
 
+
 **The Popper**
 
 _Specialist: Dave_
 
 Variations on a planned mini-game where you have to pop certain objects through a surface and onto a moving area below. Objects can either be cleared as a goal, or things need to be dropped in certain locations below to clear, or maybe need to drag and drop other colors from an inventory to complete a pattern? It's a concept that's meant to be ultra flexible and offer multiple play-styles through a common format.
+
+
+
+**Scratch and Pull**
+
+_Specialist: Kitty and Dave the Cat_
 
 Game functioning like lottery scratch tabs/pull tabs, but we'd incorporate Dave the Cat's compulsion to claw stuff to shreds. You'd be looking for things, revealing them by rubbing the touchscreen. This could be a place where people are encouraged to buy micro-transactions, functioning like games that all gamers despise, yet tons of people do anyway. Prizes could be won, etc. It's dirty, but part of the market, and we'd try to build in good value, not nefariously addict people.
 
