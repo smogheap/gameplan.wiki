@@ -15,3 +15,7 @@ See also the non-human people:
 
 * [[Dave the cat]]
 * [[Kitty the dog]]
+
+Concepts for the organizations in play:
+
+[[Cupcake Industries]]
