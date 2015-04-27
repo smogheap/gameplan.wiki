@@ -18,5 +18,5 @@ See also the non-human people:
 
 Concepts for the organizations in play:
 
-[[Cupcake Industries]]
-[[GamePlan]]
+* [[Cupcake Industries]]
+* [[GamePlan]]
