@@ -1,6 +1,6 @@
 **Augmented Reality**
 
-Specialist: **Tess**
+_Specialist: Tess_
 
 Using phones having this ability. We'd set things up so that minigames are played like that. 
 
