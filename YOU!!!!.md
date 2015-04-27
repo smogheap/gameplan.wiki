@@ -1,6 +1,4 @@
-Aren't you special!? We're so happy that you've joined the team. We really think of ourselves as family here!
-
-No. No, we really don't.
+Aren't you special!? We're so happy that you've joined the team. We really think of ourselves as family here! (Family who we moved away from at the first opportunity and never called again.)
 
 I don't know how you got this job. Not like the information is hard to come by, it's just that nobody here cared enough to bother looking it up.
 
