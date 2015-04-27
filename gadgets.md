@@ -43,3 +43,8 @@ _Specialist: Cyndie_
 Uses your touch screen, sitting flat, to show a view like under a microscope. Could potentially interact with bacteria/molecules/etc.
 
 
+**Ice Cube Survival**
+
+Specialist: no idea
+
+You have an ice cube that needs to be slid through a course that melts it, and melts it even worse if you hit certain hot spots. The goal is to completely coat the game field before the cube completely melts. This includes the hot spots though, and these evapoate very quickly, as do the squares immediately surrounding those, just less quickly.
