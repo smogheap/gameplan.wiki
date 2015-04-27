@@ -34,3 +34,12 @@ _Specialist: Kitty and Dave the Cat_
 
 Game functioning like lottery scratch tabs/pull tabs, but we'd incorporate Dave the Cat's compulsion to claw stuff to shreds. You'd be looking for things, revealing them by rubbing the touchscreen. This could be a place where people are encouraged to buy micro-transactions, functioning like games that all gamers despise, yet tons of people do anyway. Prizes could be won, etc. It's dirty, but part of the market, and we'd try to build in good value, not nefariously addict people.
 
+
+
+**Electoscopinator**
+
+_Specialist: Cyndie_
+
+Uses your touch screen, sitting flat, to show a view like under a microscope. Could potentially interact with bacteria/molecules/etc.
+
+
