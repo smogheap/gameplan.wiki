@@ -9,5 +9,6 @@ Welcome to the Gameplan wiki!
 * Lust after [[The Stuff]]!
 * Blow your mind over the insane [[battle mechanics]]!
 * There will be [[missions]].
+* [[Enemies]]. And people we don't like very much.
 
 Oh, and there are ramblings as well. Yes. [[Ramblings. You've been warned.]]
