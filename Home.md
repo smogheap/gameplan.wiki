@@ -14,5 +14,5 @@ Welcome to the Gameplan wiki!
 
 Oh, and there are ramblings as well. Yes. [[Ramblings. You've been warned.]]
 
-Even less fleshed-out than these wiki pages are some tech demos, in the code repository and as live demos here:
+Even less fleshed-out than these wiki pages are some tech demos, in the code repository and as live demos here:  
 http://smogheap.github.io/gameplan/
