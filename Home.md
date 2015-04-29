@@ -1,3 +1,4 @@
+![Gameplan](https://raw.githubusercontent.com/smogheap/gameplan/master/work/gameplan01.png)
 Welcome to the Gameplan wiki!
 
 [[Cupcake Industries]] is a business which specializes in pastries, confections, political lobbying, third-world paramilitary operations, that kind of thing.  Within its ranks of employees, and without management's knowledge, an underground organization called [[GamePlan]] has emerged.
