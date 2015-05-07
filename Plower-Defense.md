@@ -10,8 +10,6 @@ http://smogheap.github.io/gameplan/prototype/plowerdefense/
 
 The start of each level could have text like...
 
-Level 1: Whaddya mean, it slipped off??
-
 Level 1: Lock and load!
 
 Level 2: Come at me!
@@ -81,3 +79,5 @@ Level 33: K Thx Cya Bye
 Level 34: Aaaaaannnnd, dismount!
 
 Level 35: No, YOU taste it!
+
+Level 36: Whaddya mean, it slipped off??
