@@ -81,3 +81,5 @@ Level 34: Aaaaaannnnd, dismount!
 Level 35: No, YOU taste it!
 
 Level 36: Whaddya mean, it slipped off??
+
+Level 37: Wrong hole, doofus!
