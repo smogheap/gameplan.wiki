@@ -21,3 +21,8 @@ Concepts for the organizations in play:
 * [[Cupcake Industries]]
 * [[GamePlan]]
 * [[The "Enemy"]]
+
+Concepts for enemy characters:
+
+* [[BOSS]]
+
