@@ -30,6 +30,6 @@ Tess: Do you see any eyelids on that thing? No.
 
 Cyndie: OH! I thought fluffy bits were eyelids!
 
-Swen: I think those are dust bunnies.
+Swen: I think those are just dust bunnies.
 
 Boss can have some levels where you use phone or controller motion controls to roll him around doing things. Maybe the unique mechanic is that you must use your eye lasers to get through the levels, while rolling around, but it's challenging to get the laser beam to swing towards targets as you roll him around. Also, all the while, he complains about how much it "stings" to be a naked eyeball rolling around the floor like this. Clearly, he'll have to bounce too, which he is even less happy about. His gooey wet eyeball-ness picks up dirt and hair off the floor. If you get him into water, he bobs helplessly until he realizes that he can blast his lasers to propel himself around.
