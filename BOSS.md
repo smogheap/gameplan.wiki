@@ -16,12 +16,20 @@ A cult springs up, worshiping the new "World-devouring brain-overlord" and thus 
 
 At some point, Boss risks his brainly life for victory by channeling all his power to his vulcan-cannon eye lasers. His brain is destroyed, leaving just a gigantic sentient eyeball. He gloats momentarily, then realizes he's blinded himself. He becomes very very bitter at having been reduced to life as a blind eyeball. The team teases him mercilessly, of course.
 
-Sven: Ok everybody, gather round. Let's not lose SIGHT of our goal. 
+Swen: Ok everybody, gather round. Let's not lose SIGHT of our goal. 
 
 Tess: Yeah! It's time to FOCUS here.
 
 Boss: I HATE YOU ALL!!!!
 
-All: (Laughs)
+All except Boss: (Laughs)
+
+Cyndie: Did Boss laugh too? I can't tell! Hey Boss! You laugh? Huh? Did you? Gimme one blink for yes, and two blinks for no.
+
+Tess: Do you see any eyelids on that thing? No.
+
+Cyndie: OH! I thought fluffy bits were eyelids!
+
+Swen: Those are dust bunnies.
 
 Boss can have some levels where you use phone or controller motion controls to roll him around doing things. Maybe the unique mechanic is that you must use your eye lasers to get through the levels, while rolling around, but it's challenging to get the laser beam to swing towards targets as you roll him around. Also, all the while, he complains about how much it "stings" to be a naked eyeball rolling around the floor like this. Clearly, he'll have to bounce too, which he is even less happy about. His gooey wet eyeball-ness picks up dirt and hair off the floor. If you get him into water, he bobs helplessly until he realizes that he can blast his lasers to propel himself around.
