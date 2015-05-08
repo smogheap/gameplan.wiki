@@ -4,3 +4,5 @@ Also, everybody on our team wants to fuck it. Everybody. Even the girls. Especia
 
 At some point, the team takes on the T-1 Million to accomplish some goal. The player will find that each of our NPCs is secretly plotting to somehow disable and copulate with the robot. There will be a montage of them all fantasizing about how awesome it will be.
 
+Animosity will spring up over Amber's jealousy that her entire team wants to do this new enemy robot and not her anymore. Maybe at the end of this storyline, she takes over the robot's body. 
+
