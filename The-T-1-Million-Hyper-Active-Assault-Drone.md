@@ -1,4 +1,4 @@
-This is Boss' main weapon against our team. It's a ludicrously super-powered robot that's sleek, effective, and armed to the teeth. It's smart, and is searching to find its meaning in life.
+This is Boss' main weapon against our team. It's a humanoid, ludicrously super-powered robot that's sleek, effective, and armed to the teeth. It's smart, and is searching to find its meaning in life.
 
 Also, everybody on our team wants to fuck it. Everybody. Even the girls. Especially the girls. Fucking machines are made for chicks, after all, ammirite??
 
