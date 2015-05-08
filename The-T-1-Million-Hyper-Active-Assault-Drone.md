@@ -6,7 +6,7 @@ At some point, the team takes on the T-1 Million to accomplish some goal. The pl
 
 Cyndie: Girls have sex with inanimate objects WAY more than guys ever do! Why wouldn't it be natural that we wanna fuck it?
 
-Tess: Yeah, I mean, it's the same as a vibrator or shower head, or any of the machines made from powertools in the videos that Swen doesn't know we found on the server! It's you guys who are the abnormal perverts here!
+Tess: Yeah, I mean, it's the same as a vibrator or shower head, or any of the machines made from powertools in those videos that Swen doesn't know we found on the server! It's you guys who are the abnormal perverts here!
 
 Animosity will spring up over Amber's jealousy that her entire team wants to do this new enemy robot and not her anymore. Maybe at the end of this storyline, she takes over the robot's body. 
 
