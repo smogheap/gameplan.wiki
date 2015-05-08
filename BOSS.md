@@ -3,3 +3,5 @@ Boss is a boss character called boss. His underlings all call him Boss. He's the
 Lots of jokes about how if the worst thing happens, "Well, boss, at least you can just evolve into your gigantic floating brain mode and try burning the enemy to death with your vulcan-cannon eye beams."
 
 "HOW IN THE HELL DO YOU THINK THAT'S REALLY A THING THAT ANYBODY CAN ACTUALLY DO???? YOU MORON!"
+
+If the good guys show up, he plans to just quit.
