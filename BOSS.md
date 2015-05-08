@@ -17,6 +17,9 @@ A cult springs up, worshiping the new "World-devouring brain-overlord" and thus 
 At some point, Boss risks his brainly life for victory by channeling all his power to his vulcan-cannon eye lasers. His brain is destroyed, leaving just a gigantic sentient eyeball. He gloats momentarily, then realizes he's blinded himself. He becomes very very bitter at having been reduced to life as a blind eyeball. The team teases him mercilessly, of course.
 
 Sven: Ok everybody, gather round. Let's not lose SIGHT of our goal. 
+
 Tess: Yeah! It's time to FOCUS here.
+
 Boss: I HATE YOU ALL!!!!
+
 All: (Laughs)
