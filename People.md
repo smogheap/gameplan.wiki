@@ -25,4 +25,5 @@ Concepts for the organizations in play:
 Concepts for enemy characters:
 
 * [[BOSS]]
+* [[The T 1 Million Hyper Active Assault Drone]]
 
