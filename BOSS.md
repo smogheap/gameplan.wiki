@@ -1,7 +1,13 @@
-Boss is a boss character called boss. His underlings all call him Boss. He's their boss. Boss is big, probably. Boss probably isn't even anything particularly evil or dangerous. He maybe leads a rival group or something. He's also very aware that he's a rival "boss" and is quite anxious about that. He knows that opposing teams always come to take down the boss. He hates being called boss. He knows his days are numbered and at some point he's screwed. We see him basically make survival his main goal in life. 
+Boss is a boss character called Boss. His underlings all call him Boss. He's their boss. Boss is big, probably. Boss probably isn't even anything particularly evil or dangerous. He maybe leads a rival group or something. He's also very aware that he's a rival "boss" and is quite anxious about that. He knows that opposing teams always come to take down the boss. He hates being called Boss. He knows his days are numbered and at some point he's screwed. We see him basically make survival his main goal in life. 
 
-Lots of jokes about how if the worst thing happens, "Well, boss, at least you can just evolve into your gigantic floating brain mode and try burning the enemy to death with your vulcan-cannon eye beams."
+Lots of jokes about how if the worst thing happens, "Well, Boss, at least you can just evolve into your gigantic floating brain mode and burn the enemy to death with your vulcan-cannon eye beams."
 
 "HOW IN THE HELL DO YOU THINK THAT'S REALLY A THING THAT ANYBODY CAN ACTUALLY DO???? YOU MORON!"
 
-If the good guys show up, he plans to just quit.
+If the good guys show up, he plans to just quit. Cuz then he's not the boss anymore.
+
+Boss believes he's a good person, and that the things he does are justified. Same as our heroes. 
+
+Note to self: force players to wonder if they are actually good people?
+
+Have a part of the game where you play as Boss. Maybe the entire level is just him lumbering his incredible screen-filling bulk across the hallway to take a dump. The level consists of holding down the joystick to the left (heroes always go to the right), occasionally squashing an unfortunate minion between his body and the wall, leaving behind a blood smear and some bloody meat. At the end of this stupid level, he gets into the bathroom, makes gross sounds, then is victimized by one of the player's traps. Our previous missions involved turbo-charging Boss' toilet to suck him in, which works, yanking his body through the toilet. His head gets stuck though, which as his skull shatters, turns him into a gigantic floating, disembodied brain. From this point, that's what Boss is, and his motivation is that he's trying to get himself back to normal. His minions find this exhilarating that they now work for a super-brain-monster, and find it hard to actually believe Boss wants his body back at all.
