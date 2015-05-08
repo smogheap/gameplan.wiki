@@ -23,3 +23,5 @@ Tess: Yeah! It's time to FOCUS here.
 Boss: I HATE YOU ALL!!!!
 
 All: (Laughs)
+
+Boss can have some levels where you use phone or controller motion controls to roll him around doing things. Maybe the unique mechanic is that you must use your eye lasers to get through the levels, while rolling around, but it's challenging to get the laser beam to swing towards targets as you roll him around. Also, all the while, he complains about how much it "stings" to be a naked eyeball rolling around the floor like this. Clearly, he'll have to bounce too, which he is even less happy about.
