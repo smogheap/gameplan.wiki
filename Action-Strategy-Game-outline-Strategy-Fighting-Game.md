@@ -7,7 +7,7 @@ Four characters in your party, various opponents, looks like FF6, etc.
 
 You swipe the characters around the screen according to their abilities. Their range/placement is similar to how an RTS would play out, in that each is effective a certain way depending on their ranges, abilities, strength etc.
 
-There are no "turns" as an RPG. Just how fast you make decisions and how accurate you are. Must cripple spammers though. Maybe hits are much lower % damage than a typical RPG/RTS. You could, of course just throw out as many hits as you can quickly, but outhinking that will always fuck over a spammer. However, spamming will be made to look pretty...like lots of twinkly shots, etc. So aesthetically, we are encouraging spammers to throw lots of weak but pretty attacks. But to win, you've got to play properly. (I'm evil.)
+There are no "turns" as an RPG. Just how fast you make decisions and how accurate you are. Must cripple spammers though. Maybe hits are much lower % damage than a typical RPG/RTS. You could, of course just throw out as many hits as you can quickly, but out-thinking that will always fuck over a spammer. However, spamming will be made to look really pretty...like lots of twinkly shots, etc. So aesthetically, we are encouraging spammers to throw lots of weak but pretty attacks. But to win against anyone who's playing even close to the right way, you've got to play properly too. (I'm evil.)
 
 Characters would be Pokemon-like in that you collect a bunch and can assemble your team however you like. Characters can level up.
 
