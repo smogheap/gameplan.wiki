@@ -1,0 +1,25 @@
+
+This could qualify as a new game genre, I think.
+
+Mostly as a touchscreen game...
+
+Four characters in your party, various opponents, looks like FF6, etc.
+
+You swipe the characters around the screen according to their abilities. Their range/placement is similar to how an RTS would play out, in that each is effective a certain way depending on their ranges, abilities, strength etc.
+
+There are no "turns" as an RPG. Just how fast you make decisions and how accurate you are.
+
+Characters would be Pokemon-like in that you collect a bunch and can assemble your team however you like. Characters can level up.
+
+Give it a rock star/mercenary/superteam feel, to personalize and make it fun.
+
+Should be good for PvP, maybe like the online Pokemon game people would have always dreamed of.
+
+Chars have frontal attack, retreat/block moves by moving them back away from the fight again. Special moves based on double-taps. Aerial moves by tossing them up, affect group but leave them open to fire for a second.
+
+Arranging your team in a specific pattern if the enemy doesn't prevent it will activate a super move.
+
+Stages have obstacles and differing shapes to force players to adopt new strategies.
+
+
+
