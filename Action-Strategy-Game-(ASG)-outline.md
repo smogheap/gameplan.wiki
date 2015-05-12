@@ -21,5 +21,5 @@ Arranging your team in a specific pattern if the enemy doesn't prevent it will a
 
 Stages have obstacles and differing shapes to force players to adopt new strategies.
 
-
+Could have lots of modes regarding endless waves/practice even puzzle modes if that makes sense. I like MK's challenge towers where its basically normal fights but some weird thing changes battle conditions thus forcing new tactics.
 
