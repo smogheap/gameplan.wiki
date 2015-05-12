@@ -23,3 +23,7 @@ Stages have obstacles and differing shapes to force players to adopt new strateg
 
 Could have lots of modes regarding endless waves/practice even puzzle modes if that makes sense. I like MK's challenge towers where its basically normal fights but some weird thing changes battle conditions thus forcing new tactics.
 
+Adventure mode like an RPG where your entire team is on the field together and you move each individually. 
+
+When chars move, they start running to chase your moving finger. When you lift finger off screen, they leap into that position. Looks cool, and rewards decisive action. Because them chasing your finger takes longer to move than the leaping animation. 
+
