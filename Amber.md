@@ -9,3 +9,9 @@ https://www.google.com/search?q=love+doll+surprised+look&safe=off&espv=2&biw=132
 At some point, Amber will decide she's a man doll trapped in a girl doll's body, and will graft a giant dildo to herself, becoming the world's first robotic transexual A.I. (Yes, "it" can reach her mouth. Yes, "it" fits. Yes...it occasionally does. And, yes...it's awesome.)
 
 Amber is especially good with design of elaborate machinery to mass-produce confections. The parent company has no idea she exists, so they assume the team is just collectively awesome at this. When management tours the lab on occasion, the team goes to great lengths to hide Amber, who conflictingly would really like to introduce herself, gaping-blowjob-mouth and enormous-raging-phallus included.
+
+"Transdroid" is a term being thrown around as how Amber identifies. 
+
+Also, regarding upgraded versions of her personality software, they get better and etc, but when she has sex, specifically blows a load, there's a bug in the system that basically makes her blow her intelligence out her dick and into whatever she's fucking. This has the terribly unfortunate side-effect of turning her into a beta-version moron.
+
+EX: If there's a sentient printer that's scared of her, and she's an idiot, it doesn't take long for people to realize what's transpired.
