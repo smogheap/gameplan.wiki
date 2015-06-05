@@ -25,7 +25,7 @@ Swen: "Since it was a robot...and a printer...just two machines...no germs, no s
 
 Weenis: ponders for a few moments
 
-Swen: "I mean sure, there was an information exchange of some type, but it was all just...electrical.
+Swen: "I mean sure, there was an information exchange of some type, but it was all just...electrical."
 
 Weenis: looks to printer, to Swen, to printer
 
