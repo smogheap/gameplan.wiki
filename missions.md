@@ -18,5 +18,6 @@ There are online rumblings among past interns that something might not be "cool"
 Hundreds of interns are laid face-down on slabs, clothes on, but with tubes shoved up their butts. Their faces are kept mushed into piles of dirty socks. Forced to smell the stench of used footwear, fluid is pumped into and out of their butts. The resulting fluid becomes this incredibly delicious flavoring. The team resolves to destroy the machine, but dares each other to sample the butt juice before doing so. It's amazing. They all get so distracted chugging the juice and bickering over who gets the next turn, that they end up forgetting the mission. They spend all night drinking the enema flavoring. The next morning, they can't feel their feet, go to the doctor, where they're told they've consumed so much flavoring that they've all given themselves diabetes.
 
 Resentful, they go back to the facility to confront:
+
 BOSS: The Crapocalypse!
 
