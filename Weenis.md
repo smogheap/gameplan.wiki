@@ -8,5 +8,7 @@ People want to punch him in the face on sight, but he's big and would physically
 
 He's in charge of designing organic, healthy snack additives and products. Because of the enormous markup on these designer products, he's loaded. And his fortune hasn't come from ripping people off...it's a gift from the lord.
 
+Weenis thinks GoBots are the coolest. This leads to badness with Cyndie.
+
 Nobody calls him by his first name. Just Weenis.
 
