@@ -8,7 +8,7 @@ People want to punch him in the face on sight, but he's big and would physically
 
 He's in charge of designing organic, healthy snack additives and products. Because of the enormous markup on these designer products, he's loaded. And his fortune hasn't come from ripping people off...it's a gift from the lord.
 
-Weenis thinks GoBots are the coolest. This leads to badness with Cyndie.
+Weenis thinks GoBots are the coolest. This leads to badness with Cyndie. He attempts to convince her that only her oppositional defiance disorder is keeping her from liking gobots. She starts to question herself. They get into a pissing match with retaliations over it. 
 
 He's secretly the mastermind behind the enema-flavoring coverup. 
 
