@@ -6,6 +6,6 @@ Dave has a thing about never feeling like there's enough litter boxes around. He
 
 Kitty the Dog likes to eat cat poop, and for a while we'll see that she does so gleefully. Thing is, Dave has no idea this is a thing with dogs. He's just never seen Kitty eating poop. At one point, upon learning, Dave seriously freaks out.
 
-"All this time, I've been establishing my ultimate kingdom of cat-boxes...all this time...my most precious dream...my most cherished motivation...all this time...and I've just been building some stupid dog an all-you-can-eat POOP BUFFET????" 
+"All this time, I've been establishing my ultimate kingdom of cat-boxes...all this time...my most precious dream...my most cherished motivation...all this time...and I've just been building some demented pervert an all-you-can-eat POOP BUFFET????" 
 
 
