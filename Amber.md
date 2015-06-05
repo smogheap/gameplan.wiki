@@ -33,7 +33,8 @@ Swen: "Yep...just two machines...making sweet, sweet love...just getting it on..
 
 Weenis: looks toward printer, returns to vigorously scrubbing
 
-
+-----------------------------------
+Amber frequently fucks the office equipment. The printer is her favorite target. It gets paper jams a lot. People frequently open the paper drawer to find it all bunched up, rumpled hard up into the slot. Amber was here.
 
 
 
