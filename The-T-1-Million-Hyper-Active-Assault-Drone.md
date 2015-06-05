@@ -1,6 +1,6 @@
 This is Boss' main weapon against our team. It's a humanoid, ludicrously super-powered robot that's sleek, effective, and armed to the teeth. It's smart, and is searching to find its meaning in life.
 
-Also, everybody on our team wants to fuck it. Everybody. Even the girls. Especially the girls. Fucking machines are made for chicks, after all, ammirite??
+Also, everybody on our team wants to fuck it. Everybody. Even the girls. Especially the girls. "Fucking machines" are generally built for chicks, after all, ammirite??
 
 At some point, the team takes on the T-1 Million to accomplish some goal. The player will find that each of our NPCs is secretly plotting to somehow disable and copulate with the robot. There will be a montage of them all fantasizing about how awesome it will be. For some, it's a power thing. Others are just geeks. The ladies tell the guys:
 
