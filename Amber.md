@@ -17,6 +17,7 @@ Also, regarding upgraded versions of her personality software, they get better a
 EX: If there's a sentient printer that's scared of her, and she's an idiot, it doesn't take long for people to realize what's transpired.
 
 
+
 Swen to Weenis who is vigorously clorox-wiping a recently-used printer: "Hey...ah...you know...there wasn't any actual fluid transfer, right?"
 
 Weenis: looks at other
