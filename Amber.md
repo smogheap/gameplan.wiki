@@ -17,13 +17,21 @@ Also, regarding upgraded versions of her personality software, they get better a
 EX: If there's a sentient printer that's scared of her, and she's an idiot, it doesn't take long for people to realize what's transpired.
 
 Swen to Weenis who is vigorously clorox-wiping a recently-used printer: "Hey...ah...you know...there wasn't any actual fluid transfer, right?"
+
 Weenis: looks at other
+
 Swen: "Since it was a robot...and a printer...just two machines...no germs, no sperms..."
+
 Weenis: ponders for a few moments
+
 Swen: "I mean sure, there was an information exchange of some type, but it was all just...electrical.
+
 Weenis: looks to printer, to Swen, to printer
+
 Swen: "Yep...just two machines...making sweet, sweet love...just getting it on..."
+
 Weenis: looks toward printer, returns to vigorously scrubbing
+
 
 
 
